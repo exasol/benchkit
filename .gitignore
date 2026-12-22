@@ -176,3 +176,7 @@ public/**/.benchkit/
 !public/comparisons/results/**/*.csv
 public/comparisons/results/*/reports/
 public/comparisons/results/*/figures/
+
+# Leaderboard reproduction packages: linked from the site and served by
+# GitHub Pages, so they must be tracked (overrides packages/ above)
+!public/*/packages/
